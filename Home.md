@@ -25,13 +25,17 @@ Des éléments HTML réutilisables pour simplifier le développement web.
 
 ### 🎮 Jeux Vidéo
 - **Jeux en CMD** : Un jeu en ligne de commande (CMD) développé en Python. Ce projet explore les capacités de Python pour créer des jeux textuels interactifs.
+
 - **Jeux en Python** : Des jeux développés en Python, allant des jeux textuels aux jeux graphiques. Ce projet est une excellente démonstration des capacités de Python pour le développement de jeux.
+> La page d'un cours de construction un ajout plus tard des liens va arriver
 - **Jeux en HTML** : Des jeux développés en HTML et JavaScript. Ces projets montrent comment créer des jeux interactifs directement dans le navigateur.
+> La page d'un cours de construction un ajout plus tard des liens va arriver
 
 ### 🌐 Sites Web
 - **Projets en JavaScript** : Des projets web utilisant JavaScript, incluant des sites web interactifs et des jeux en ligne. JavaScript est essentiel pour le développement web moderne.
+> La page d'un cours de construction un ajout plus tard des liens va arriver
 - **Sites Web** : Des modèles et des squelettes de sites web prêts à l'emploi pour divers usages. Ces projets visent à aider les utilisateurs à créer rapidement et facilement leurs propres sites web.
-
+> La page d'un cours de construction un ajout plus tard des liens va arriver
 
 ## 🚀 Projets Prévus
 
