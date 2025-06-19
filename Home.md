@@ -22,7 +22,7 @@ Il est possible de choisir parmi différents codes tels que des menus ou des bar
 
 - **Objets HTML** : 
 Des éléments HTML réutilisables pour simplifier le développement web.
-> 20/06/2025 -** 2 pages ont été crées, elles seront bientôt publiées**
+> 20/06/2025 - **2 pages ont été crées, elles seront bientôt publiées**
 
 
 ### 🎮 Jeux Vidéo
