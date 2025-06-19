@@ -22,7 +22,8 @@ Il est possible de choisir parmi différents codes tels que des menus ou des bar
 
 - **Objets HTML** : 
 Des éléments HTML réutilisables pour simplifier le développement web.
-> La page d'un cours de construction un ajout plus tard des liens va arriver
+> 20/06/2025 -** 2 pages ont été crées, elles seront bientôt publiées**
+
 
 ### 🎮 Jeux Vidéo
 - **Jeux en CMD** : Un jeu en ligne de commande (CMD) développé en Python. Ce projet explore les capacités de Python pour créer des jeux textuels interactifs.
